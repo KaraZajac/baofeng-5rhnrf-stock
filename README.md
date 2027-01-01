@@ -43,12 +43,13 @@ It also puts back the radio's memory chip, from the copy that was made when Beow
 | `Baofeng_UV-5RM_5RHNRF_V0.22.BF` | 65,552 | The firmware for `5RHNRF` and its block of data, in the format that the radio's bootloader takes | `628d194c66d4ba94fca012968664dfbe09331d48d0d2552140d134de35663eac` |
 | `Baofeng_UV-5RM_5RHNRF-B_V0.07.BF` | 65,552 | The same for `5RHNRF B` | `d43aced4d07867ffcb65e264da992183257f2b76d040880ed760180cc6cdd893` |
 | `Baofeng_UV-5RM_5RHNRF_V0.22_letters.bin` | 495,616 | What belongs into the radio's memory chip from `0x010000` on: the letters that both of them write with. Beowulf has its lists there | `11a11141cbf6f4e79c2c4e795b1cf58b1f35fbf7ad6825a340c253cb916cb3a7` |
+| `Baofeng_UV-5RM_5RHNRF_V0.22_voices.bin` | 573,440 | The same from `0x0C0000` on: the picture that both start with and the voice that says what the keys do. Beowulf has police, fire and towns there since 0.9.0 | `8380fc0c3d777344cd26486b3fdf4b70e306d51de8c9f0725997e7ce394161be` |
 
 Each firmware was read out of two radios, each of which gave the part that the other one couldn't ([how](https://github.com/KaraZajac/Beowulf/blob/main/docs/STOCK-DUMP.md)). Nothing in these files is from an owner: no channels, no settings, no
 calibration.
 
 - **V0.22** is from our own two radios, on 2026-12-27. It went back on one of them afterwards, and it runs.
-- **V0.07** is a gift from sheehanisageek, on 2027-01-01 ([the story](https://github.com/KaraZajac/Beowulf/issues/2)). It went back on one of those two radios, and it runs. It also starts on our simulated radio. The letters in that radio's memory chip
-  are the same as in the file here, byte for byte.
+- **V0.07** is a gift from sheehanisageek, on 2027-01-01 ([the story](https://github.com/KaraZajac/Beowulf/issues/2)). It went back on one of those two radios, and it runs. It also starts on our simulated radio. The letters, the picture
+  and the voice in that radio's memory chip are the same as in the files here, byte for byte.
 
 There's no warranty. What you put on your radio is at your own risk.
