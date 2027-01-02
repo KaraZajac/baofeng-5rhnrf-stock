@@ -21,20 +21,11 @@ Turn the radio off, hold **8**, and turn it on. The first line says it:
 
 The radio has Beowulf, the programming cable is plugged in, and the battery is full. Your channels and the calibration stay. If the power goes or the cable comes out, start it again.
 
-**V0.22, without a B:**
-
 - **With the browser,** Chrome, Edge or Firefox on a computer: [beowulf.karazajac.io/installer/#back](https://beowulf.karazajac.io/installer/#back)
-- **With Python:** `python3 beowulf.py stock`, from a [release of Beowulf](https://github.com/KaraZajac/Beowulf/releases/latest)
+- **With Python:** `python3 beowulf.py stock`, from a [release of Beowulf](https://github.com/KaraZajac/Beowulf/releases/latest), 0.9.0 or later
 
-Both get what they need from here, check it, and do the rest.
-
-**V0.07, with a B:** those two don't know this one yet, and refuse such a radio. Until they do, there's a tool in [Beowulf's source](https://github.com/KaraZajac/Beowulf), and it has worked on a real radio:
-
-```sh
-python3 dumper/dump.py stock Baofeng_UV-5RM_5RHNRF-B_V0.07.BF
-```
-
-It also puts back the radio's memory chip, from the copy that was made when Beowulf went on. So it needs the computer where that copy is, in the folder `beowulf-backup`.
+Both get what they need from here, check it, see by themselves which of the two firmwares fits, and do the rest. V0.22 has gone back on a real radio that way. V0.07 has gone back on one, too, but with another tool: [dump.py](https://github.com/KaraZajac/Beowulf/blob/main/docs/STOCK-DUMP.md) from
+Beowulf's source.
 
 ## What's here
 
@@ -43,7 +34,7 @@ It also puts back the radio's memory chip, from the copy that was made when Beow
 | `Baofeng_UV-5RM_5RHNRF_V0.22.BF` | 65,552 | The firmware for `5RHNRF` and its block of data, in the format that the radio's bootloader takes | `628d194c66d4ba94fca012968664dfbe09331d48d0d2552140d134de35663eac` |
 | `Baofeng_UV-5RM_5RHNRF-B_V0.07.BF` | 65,552 | The same for `5RHNRF B` | `d43aced4d07867ffcb65e264da992183257f2b76d040880ed760180cc6cdd893` |
 | `Baofeng_UV-5RM_5RHNRF_V0.22_letters.bin` | 495,616 | What belongs into the radio's memory chip from `0x010000` on: the letters that both of them write with. Beowulf has its lists there | `11a11141cbf6f4e79c2c4e795b1cf58b1f35fbf7ad6825a340c253cb916cb3a7` |
-| `Baofeng_UV-5RM_5RHNRF_V0.22_voices.bin` | 573,440 | The same from `0x0C0000` on: the picture that both start with and the voice that says what the keys do. From version 0.9.0 on Beowulf has police, fire and towns there | `8380fc0c3d777344cd26486b3fdf4b70e306d51de8c9f0725997e7ce394161be` |
+| `Baofeng_UV-5RM_5RHNRF_V0.22_voices.bin` | 573,440 | The same from `0x0C0000` on: the picture that both start with and the voice that says what the keys do. Since version 0.9.0 Beowulf has police, fire and towns there | `8380fc0c3d777344cd26486b3fdf4b70e306d51de8c9f0725997e7ce394161be` |
 | `Baofeng_UV-5RM_5RHNRF_V0.22_memory-chip.bin` | 2,097,152 | The whole memory chip of a radio that says `5RHNRF`, as it was before Beowulf | `ec28c2936aef3002d8b66d3cabdf36d5363c9fc201eb1f838f3c45ae728bd848` |
 | `Baofeng_UV-5RM_5RHNRF-B_V0.07_memory-chip.bin` | 2,097,152 | The same of a radio that says `5RHNRF B` | `adc20e3f8c7eb5ef6e72e04da6a574b7bc7eb105add7f0d6aa4ddab0ed3eaa77` |
 
